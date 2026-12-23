@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-labelledby="t d">
+  <title id="t">Grover Quantum Entropy Threshold Scale</title>
+  <desc>32-block segmented entropy scale comparing classical bits (0 to 512) against Grover-adjusted post-quantum effective bits (0 to 256).</desc>
+  <defs>
+    <pattern id="haz" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="9" height="18" fill="#FACC15" />
+      <rect x="9" width="9" height="18" fill="#0A0A0A" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="184" fill="#0A0A0A" />
+  <rect x="3" y="3" width="1194" height="178" fill="#141414" stroke="#F4F1EA" stroke-width="3" />
+
+  <!-- Header -->
+  <rect x="3" y="3" width="1194" height="36" fill="#0A0A0A" />
+  <line x1="3" y1="39" x2="1197" y2="39" stroke="#E60023" stroke-width="3" />
+  <text x="24" y="27" font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="14" font-weight="800" letter-spacing="2" fill="#F4F1EA">ENTROPY MANIFESTO · CLASSICAL (H) VS GROVER PQ BOUND (H/2)</text>
+  <text x="1176" y="27" text-anchor="end" font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#A8A49C">0–512b SCALE</text>
+
+  <!-- Track Background -->
+  <rect x="24" y="64" width="1152" height="52" fill="#0A0A0A" stroke="#F4F1EA" stroke-width="3" />
+
+  <!-- Tier 1: Compromised (0–128b) = 25% = 284px -->
+  <rect x="30" y="70" width="278" height="40" fill="url(#haz)" />
+  <rect x="74" y="78" width="190" height="24" fill="#0A0A0A" />
+  <text x="169" y="95" text-anchor="middle" font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.4" fill="#FACC15">STATE-READABLE</text>
+
+  <!-- Tier 2: Classical Safe (128–255b) = 25% = 284px -->
+  <rect x="314" y="70" width="278" height="40" fill="#F4F1EA" />
+  <text x="453" y="95" text-anchor="middle" font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.4" fill="#0A0A0A">CLASSICAL SAFE</text>
+
+  <!-- Tier 3: Post-Quantum Autonomous (256–512b) = 50% = 572px -->
+  <rect x="598" y="70" width="572" height="40" fill="#E60023" />
+  <text x="884" y="95" text-anchor="middle" font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="13" font-weight="800" letter-spacing="2" fill="#F4F1EA">★ POST-QUANTUM AUTONOMOUS (≥256b / ≥128b PQ)</text>
+
+  <!-- Threshold Tick Markers -->
+  <g stroke="#F4F1EA" stroke-width="3">
+    <line x1="311" y1="54" x2="311" y2="128" />
+    <line x1="595" y1="54" x2="595" y2="128" stroke="#E60023" />
+  </g>
+
+  <!-- Labels -->
+  <g font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="12" font-weight="700">
+    <text x="24" y="148" fill="#A8A49C">0b (0b PQ)</text>
+    <text x="311" y="148" text-anchor="middle" fill="#F4F1EA">128b (64b PQ)</text>
+    <text x="595" y="148" text-anchor="middle" fill="#E60023">256b (128b PQ SAFE GATE)</text>
+    <text x="1176" y="148" text-anchor="end" fill="#F4F1EA">512b (256b PQ)</text>
+  </g>
+
+  <text x="24" y="168" font-family="'JetBrains Mono', 'Liberation Mono', Consolas, monospace" font-size="11" fill="#8E8A82">Adversary baseline: 10¹² guesses/sec average · Reject-sampled CSPRNG · Zero modulo bias</text>
+</svg>
