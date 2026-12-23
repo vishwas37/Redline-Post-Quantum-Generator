@@ -1,0 +1,6 @@
+{
+  "name": "REDLINE PQ — Post-Quantum Password Forge",
+  "description": "100% client-side post-quantum password, Diceware passphrase, and recovery key generator engineered against Grover's algorithm with rejection sampling and zero persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
