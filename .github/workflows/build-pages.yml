@@ -20,6 +20,8 @@ jobs:
       - name: Build for the repository path
         run: |
           set -euo pipefail
+          # Vite 8 requires esbuild 0.27 or 0.28. Apply the override only in CI.
+          npm pkg set devDependencies.esbuild=0.28.2
           if [ -f package-lock.json ]; then
             npm ci --no-audit --no-fund --ignore-scripts
           else
